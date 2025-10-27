@@ -1,10 +1,12 @@
 Dit is mijn Embassy website en mijn accessibility is 81 procent
-<img width="500" height="326" alt="image" src="https://github.com/user-attachments/assets/2b37b3d9-7a10-407f-95a9-55631cdd59d0" />
+<img width="500" height="261" alt="image" src="https://github.com/user-attachments/assets/295a0809-66c9-410c-a0b8-2f393ccdf45d" />
 
+Dit zijn al mijn problemen
+<img width="500" height="326" alt="image" src="https://github.com/user-attachments/assets/2b37b3d9-7a10-407f-95a9-55631cdd59d0" />
 1. Background and foreground colors do not have a sufficient contrast ratio
 Betekenis:
-De tekstkleur (foreground) en de achtergrondkleur (background) hebben te weinig contrast. Dat betekent dat de tekst moeilijk leesbaar is voor mensen met een visuele beperking of op een scherm met slechte helderheid.
-Oplossing = Gebruik kleuren met meer contrast. Je kunt dit testen met een contrast checker (bijv. WebAIM Contrast Checker).
+De tekstkleur foreground en de achtergrondkleur background van mijn instagram en youtube button hebben te weinig contrast. Dat betekent dat de tekst moeilijk leesbaar is voor mensen met een visuele beperking of op een scherm met slechte helderheid.
+Oplossing = Gebruik kleuren met meer contrast. Je kunt dit testen met een contrast checker bijv. WebAIM Contrast Checker.
 
 2. Form elements do not have associated labels
 Betekenis:
