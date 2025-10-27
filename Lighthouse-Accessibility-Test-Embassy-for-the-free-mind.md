@@ -1,10 +1,9 @@
 Dit is mijn Embassy website en mijn accessibility is 81 procent
 <img width="500" height="261" alt="image" src="https://github.com/user-attachments/assets/295a0809-66c9-410c-a0b8-2f393ccdf45d" />
 
-
-
 Dit zijn al mijn problemen
 <img width="500" height="326" alt="image" src="https://github.com/user-attachments/assets/2b37b3d9-7a10-407f-95a9-55631cdd59d0" />
+
 1. Background and foreground colors do not have a sufficient contrast ratio
 Betekenis:
 De tekstkleur foreground en de achtergrondkleur background van mijn instagram en youtube button hebben te weinig contrast. Dat betekent dat de tekst moeilijk leesbaar is voor mensen met een visuele beperking of op een scherm met slechte helderheid.
@@ -26,6 +25,7 @@ Een lijst (<ul> of <ol>) bevat iets anders dan <li>-elementen. Dat mag niet volg
 Oplossing = Zorg dat in een lijst alleen <li>-elementen (en eventueel <script> of <template>) staan
 
 <img width="496" height="331" alt="image" src="https://github.com/user-attachments/assets/25aad8f3-79e4-4f44-bc88-bc5d6458650d" />
+
 <img width="500" height="299" alt="image" src="https://github.com/user-attachments/assets/46421c2d-6020-4506-9f87-5b97bfe24540" />
 
 **Dit zijn alle goede onderdelen.**
