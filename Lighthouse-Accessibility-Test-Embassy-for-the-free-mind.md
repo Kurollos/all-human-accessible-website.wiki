@@ -23,10 +23,8 @@ Oplossing = Zorg dat elke link duidelijke tekst of een aria-label heeft.
 Betekenis:
 Een lijst (<ul> of <ol>) bevat iets anders dan <li>-elementen. Dat mag niet volgens HTML-regels.
 Oplossing = Zorg dat in een lijst alleen <li>-elementen (en eventueel <script> of <template>) staan
+<img width="487" height="329" alt="image" src="https://github.com/user-attachments/assets/e3a1f587-a328-4eef-8cfe-c0c7bd59c03d" />
 
-<img width="496" height="331" alt="image" src="https://github.com/user-attachments/assets/25aad8f3-79e4-4f44-bc88-bc5d6458650d" />
-
-<img width="500" height="299" alt="image" src="https://github.com/user-attachments/assets/46421c2d-6020-4506-9f87-5b97bfe24540" />
 
 **Dit zijn alle goede onderdelen.**
 * De ARIA-attributen passen bij het type element.
