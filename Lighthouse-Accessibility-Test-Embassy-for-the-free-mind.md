@@ -4,8 +4,6 @@ Dit is mijn Embassy website en mijn accessibility is 81 procent
 Dit zijn al mijn problemen met mijn website 
 <img width="500" height="326" alt="image" src="https://github.com/user-attachments/assets/2b37b3d9-7a10-407f-95a9-55631cdd59d0" />
 
-<img width="487" height="329" alt="image" src="https://github.com/user-attachments/assets/e3a1f587-a328-4eef-8cfe-c0c7bd59c03d" />
-<img width="518" height="244" alt="image" src="https://github.com/user-attachments/assets/b6c846a1-ac08-4d87-8fb9-5efee6c5c9fe" />
 
 1. Background and foreground colors do not have a sufficient contrast ratio
 Betekenis:
@@ -27,7 +25,8 @@ Betekenis:
 Een lijst (<ul> of <ol>) bevat iets anders dan <li>-elementen. Dat mag niet volgens HTML-regels.
 Oplossing = Zorg dat in een lijst alleen <li>-elementen (en eventueel <script> of <template>) staan
 
-
+<img width="487" height="329" alt="image" src="https://github.com/user-attachments/assets/e3a1f587-a328-4eef-8cfe-c0c7bd59c03d" />
+<img width="518" height="244" alt="image" src="https://github.com/user-attachments/assets/b6c846a1-ac08-4d87-8fb9-5efee6c5c9fe" />
 
 
 **Dit zijn alle goede onderdelen.**
